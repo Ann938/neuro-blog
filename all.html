@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Все статьи — блог Пикабу Нейро</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Montserrat:wght@400;600&family=Roboto:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="all">
+<div data-header></div>
+
+<main class="wrap all-main">
+  <div class="page-title">
+    <h1 id="title">Все статьи</h1>
+    <nav class="crumbs"><a href="#">Главная</a><img src="img/slash.svg" alt=""><a href="index.html">Статьи</a><img src="img/slash.svg" alt=""><span class="cur cur--s" id="crumb-cur">Все статьи</span></nav>
+  </div>
+
+  <div class="all-content">
+    <div class="blog-block" id="list-top">
+      <nav class="tabs" id="tabs"></nav>
+      <div class="grid" id="grid"></div>
+      <button class="btn more-btn" id="more">Показать ещё</button>
+    </div>
+    <nav class="pagination" id="pagination" aria-label="Страницы"></nav>
+
+    <section class="carousel" id="popular">
+      <div class="carousel__head">
+        <h2 class="h-sec">Популярные статьи</h2>
+        <div class="carousel__ctrl">
+          <button class="icon-btn" aria-label="Назад"><img src="img/arrow-left.svg" width="24" height="24" alt=""></button>
+          <button class="icon-btn" aria-label="Вперёд"><img src="img/arrow-right.svg" width="24" height="24" alt=""></button>
+        </div>
+      </div>
+      <div class="carousel__track"></div>
+    </section>
+
+    <section class="about">
+      <h2>О блоге Пикабу Нейро</h2>
+      <p>Рассказываем, как использовать искусственный интеллект в работе, учёбе и повседневных делах. На примерах показываем, как писать промпты, создавать изображения и выбирать нейросеть под задачу.</p>
+    </section>
+  </div>
+</main>
+
+<div data-footer></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
