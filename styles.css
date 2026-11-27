@@ -44,7 +44,7 @@ img { display: block; }
 .btn:hover { background: #4a59cc; }
 
 /* ---------- Шапка МВ ---------- */
-.header-mv { display: none; align-items: center; gap: 16px; padding: 8px 16px; background: var(--bg-tonned); }
+.header-mv { display: none; align-items: center; gap: 16px; padding: 8px 16px; background: var(--bg-clear); }
 .btn-icon { display: inline-flex; padding: 8px; border-radius: 16px; }
 
 /* ---------- Общая раскладка ---------- */
@@ -235,7 +235,7 @@ img { display: block; }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 
 .toc { position: sticky; top: 16px; width: 384px; flex-shrink: 0; padding: 16px; border-radius: 20px; background: var(--bg-tonned); display: flex; flex-direction: column; }
-.toc a { padding: 12px; border-radius: 20px; font-size: 16px; line-height: 24px; color: #f2f3f7; transition: background .15s; }
+.toc a { padding: 12px; border-radius: 20px; font-size: 14px; line-height: 24px; color: #f2f3f7; transition: background .15s; }
 .toc a:hover { background: rgba(18, 22, 51, .6); }
 .toc a.is-active { background: #121633; color: var(--text-inv); font-weight: 500; }
 
