@@ -92,7 +92,7 @@ img { display: block; }
 .bullets button.is-active { background: var(--accent); }
 
 /* ---------- Карусель «Популярные» ---------- */
-.carousel { display: flex; flex-direction: column; gap: 16px; }
+.carousel { display: flex; flex-direction: column; gap: 24px; }
 .carousel__head { display: flex; align-items: center; justify-content: space-between; width: calc(100% - 40px); }
 .carousel__ctrl { display: flex; gap: 12px; }
 .carousel__track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
@@ -162,7 +162,7 @@ img { display: block; }
 .footer__row a:hover { text-decoration: underline; }
 
 /* ---------- Статья ---------- */
-.art { display: flex; flex-direction: column; gap: 24px; padding: 40px var(--pad) 24px; max-width: calc(1280px + var(--pad) * 2); margin: 0 auto; }
+.art { display: flex; flex-direction: column; gap: 16px; padding: 32px var(--pad) 24px; max-width: calc(1280px + var(--pad) * 2); margin: 0 auto; }
 .art__top { display: flex; flex-direction: column; gap: 16px; }
 .art__crumbs { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .back { display: inline-flex; padding: 4px; border-radius: 12px; background: rgba(31, 32, 33, .4); flex-shrink: 0; }
@@ -239,9 +239,8 @@ img { display: block; }
 .toc a:hover { background: rgba(18, 22, 51, .6); }
 .toc a.is-active { background: #121633; color: var(--text-inv); font-weight: 500; }
 
-.more { display: flex; flex-direction: column; gap: 16px; }
+.more { display: flex; flex-direction: column; gap: 24px; margin-top: 32px; }
 .more .carousel__head { width: 100%; }
-.more .gcard { padding: 16px 12px; }
 .more__title { font-family: var(--roboto); font-weight: 500; font-size: 24px; line-height: 32px; color: var(--text-heading); }
 
 .toc-mv { display: none; }
@@ -300,7 +299,7 @@ img { display: block; }
   .about h2 { font-size: 20px; line-height: 28px; }
 
   /* статья */
-  .art { padding: 16px 12px; gap: 16px; max-width: 720px; }
+  .art { padding: 16px 12px; gap: 24px; max-width: 720px; }
   .art__top { gap: 24px; }
   .art__crumbs { justify-content: flex-start; }
   .art__crumbs .crumbs { flex: 1; }
@@ -329,7 +328,7 @@ img { display: block; }
   .rate__none { color: var(--label-2); }
   .share { flex-direction: column; align-items: flex-start; }
   .toc { display: none; }
-  .more { gap: 24px; }
+  .more { gap: 16px; margin-top: 8px; }
   .more__title { font-size: 20px; line-height: 28px; }
 
   body.is-article .header-mv { position: sticky; top: 0; z-index: 30; }
