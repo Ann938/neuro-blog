@@ -192,12 +192,13 @@ img { display: block; }
 .sect { display: flex; flex-direction: column; gap: 12px; }
 .sect h3 { font-family: var(--roboto); font-weight: 600; font-size: 16px; line-height: 24px; color: var(--text-heading); }
 .h-art { font-family: var(--roboto); font-weight: 500; font-size: 18px; line-height: 28px; color: var(--text-heading); }
-.sub { display: flex; flex-direction: column; gap: 8px; }
+.sub { display: flex; flex-direction: column; gap: 12px; }
+.txt { display: flex; flex-direction: column; gap: 8px; }
 .par { font-family: var(--roboto); font-size: 14px; line-height: 24px; color: var(--text-par); }
 .par + .par.gap { margin-top: 12px; }
 .pic { position: relative; height: 400px; border-radius: 28px; overflow: hidden; }
 .pic img { width: 100%; height: 100%; object-fit: cover; }
-.quote { display: flex; gap: 8px; align-items: flex-start; padding: 12px; border-radius: 12px; background: #1b214c; color: #f2f3f7; font-size: 14px; line-height: 24px; }
+.quote { display: flex; gap: 8px; align-items: flex-start; padding: 12px; border-radius: 12px; background: var(--bg-tonned); color: #f2f3f7; font-size: 14px; line-height: 24px; }
 .faq { display: flex; flex-direction: column; gap: 12px; }
 .acc { border: 1px solid var(--stroke); border-radius: 13px; background: var(--bg-tonned); overflow: hidden; }
 .acc__head { width: 100%; display: flex; align-items: center; gap: 8px; padding: 16px; text-align: left; font-weight: 500; font-size: 14px; line-height: 24px; }
@@ -233,10 +234,10 @@ img { display: block; }
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); padding: 8px 16px; border-radius: 12px; background: #1b214c; color: var(--text-inv); font-size: 14px; opacity: 0; pointer-events: none; transition: .25s; z-index: 50; }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 
-.toc { position: sticky; top: 16px; width: 384px; flex-shrink: 0; padding: 16px; border-radius: 28px; background: var(--bg-tonned); display: flex; flex-direction: column; }
+.toc { position: sticky; top: 16px; width: 384px; flex-shrink: 0; padding: 16px; border-radius: 20px; background: var(--bg-tonned); display: flex; flex-direction: column; }
 .toc a { padding: 12px; border-radius: 20px; font-size: 16px; line-height: 24px; color: #f2f3f7; transition: background .15s; }
-.toc a:hover { background: rgba(27, 33, 76, .5); }
-.toc a.is-active { background: #1b214c; color: var(--text-inv); font-weight: 500; }
+.toc a:hover { background: rgba(18, 22, 51, .6); }
+.toc a.is-active { background: #121633; color: var(--text-inv); font-weight: 500; }
 
 .more { display: flex; flex-direction: column; gap: 16px; }
 .more .carousel__head { width: 100%; }
@@ -330,7 +331,7 @@ img { display: block; }
   .more__title { font-size: 20px; line-height: 28px; }
 
   body.is-article .header-mv { position: sticky; top: 0; z-index: 30; }
-  .toc-mv { display: block; position: fixed; left: 0; right: 0; top: 56px; z-index: 29; background: var(--bg-tonned); border-radius: 0 0 20px 20px; overflow: hidden; box-shadow: 0 0 1px rgba(12, 12, 13, .88), 0 16px 24px rgba(31, 32, 33, .72); transform: translateY(-12px); opacity: 0; visibility: hidden; transition: opacity .2s, transform .2s, visibility .2s; }
+  .toc-mv { display: block; position: fixed; left: 0; right: 0; top: 56px; z-index: 29; background: var(--bg-clear); border-radius: 0 0 20px 20px; overflow: hidden; box-shadow: 0 0 1px rgba(12, 12, 13, .88), 0 16px 24px rgba(31, 32, 33, .72); transform: translateY(-12px); opacity: 0; visibility: hidden; transition: opacity .2s, transform .2s, visibility .2s; }
   .toc-mv.is-shown { transform: none; opacity: 1; visibility: visible; }
   .toc-mv__head { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 12px; font-weight: 500; font-size: 16px; line-height: 24px; color: var(--text-heading); }
   .toc-mv__head span.ar { display: inline-flex; padding: 4px; border-radius: 8px; }
@@ -339,5 +340,5 @@ img { display: block; }
   .toc-mv__list { display: none; max-height: calc(100vh - 120px); overflow: auto; }
   .toc-mv.is-open .toc-mv__list { display: block; }
   .toc-mv__list a { display: block; padding: 12px; font-size: 14px; line-height: 24px; color: #f2f3f7; }
-  .toc-mv__list a.is-active { background: #1b214c; color: var(--text-inv); font-weight: 500; }
+  .toc-mv__list a.is-active { background: #121633; color: var(--text-inv); font-weight: 500; }
 }
